@@ -15,7 +15,7 @@ window.SPA_CONTENT = {
     name: 'Studio Panic Attack',
     owner: 'Ema Nova',
     email: 'MayDay@studiopanicattack.com',
-    tagline: 'Swiss knife of art & design',
+    tagline: 'Swiss knife of art, design & technology',
     statement: 'Chaotic space of creativity & multidisciplinary ideas exploring the limits of the human curiosity.',
     year: 2026,
     /* Fill these in to show the links (empty = hidden). */

@@ -6,6 +6,12 @@
   'use strict';
   var SPA = window.SPA, C = SPA.C, h = SPA.h, pad = SPA.pad;
 
+  /* hand-drawn motto (PNG, 1098x566): Swiss knife of Art, Design & Technology */
+  function motto(o) {
+    return h('img', Object.assign({ src: 'media/logo/swissknifemotto.png', width: 1098, height: 566,
+      loading: 'lazy', decoding: 'async', draggable: 'false' }, o));
+  }
+
   /* ── HOME ────────────────────────────────────────────────────────────────
      1. the sphere of selected works   2. the statement + 3D knot
      3. four kinds of work, each with flying pictures and an Explore link
@@ -229,7 +235,7 @@
 
     el = h('section.orbit',
       h('div.orbit__intro', h('p.eyebrow', C.home.eyebrow), h('p.orbit__sub', C.home.sub)),
-      h('div.orbit__motto', SPA.img('logo/swissknifelogotext', { alt: C.site.tagline, eager: true })),
+      h('div.orbit__motto', motto({ alt: C.site.tagline, loading: 'eager' })),
       cloud,
       h('div.orbit__status', h('i.dot'), status),
       crumb,
@@ -328,7 +334,7 @@
           h('div', h('h2.meta', 'Disciplines'), h('ul', A.disciplines.map(function (d) { return h('li', d); }))),
           h('div', h('h2.meta', 'Places'), h('ul', A.places.map(function (d) { return h('li', d); })))),
         h('section.about__knife', knife,
-          SPA.img('logo/swissknifelogotext', { alt: S.tagline, cls: 'about__tagline' })),
+          motto({ alt: S.tagline, 'class': 'about__tagline' })),
         SPA.info('about/imagestrip') ? h('div.about__strip', SPA.img('about/imagestrip', { thumb: false, alt: 'Film strip of recent work' })) : null,
         footer()));
     requestAnimationFrame(function () {
