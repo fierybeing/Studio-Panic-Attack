@@ -41,11 +41,14 @@ const INNER_LETTER_SPACING = USER_LETTER_SPACING / PATH_SCALE;
 const OUTLINE_OFFSET = { x: 646.625, y: 38.1875 };
 
 // Logo overlay — sits on top of the spinning text at its native size.
+// Native image is 1098×566 (3-line motto). Width chosen so "SWISS KNIFE"
+// renders at the same size as the previous 2-line artwork; box stays
+// centred on the same point (331, 318) as before.
 const LOGO = {
-  width: 235,
-  height: 102.31,
-  x: 213.5,
-  y: 266.84,
+  width: 200,
+  height: 103.1,
+  x: 231,
+  y: 266.45,
 };
 
 const LOGO_HREF = '/logo/SwissKnifeLogoText.png';
